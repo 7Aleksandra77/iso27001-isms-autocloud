@@ -48,4 +48,4 @@ Dziękuję [Szkole Jakości](https://www.szkolajakosci.pl/) za materiały szkole
 
 ## Autorka i prawa
 
-© 2026 Aleksandra Dudek. Projekt edukacyjny, firma fikcyjna. Wykorzystanie za podaniem autora. Nie dotyczy to materiałów innych autorów.
+© 2026 Aleksandra Dudek. Projekt edukacyjny, firma fikcyjna.
