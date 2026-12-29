@@ -48,4 +48,4 @@ Thank you to [Szkoła Jakości](https://www.szkolajakosci.pl/) for the training 
 
 ## Author and rights
 
-© 2026 Aleksandra Dudek. Educational project, fictional company. Reuse with attribution. This does not cover materials by other authors.
+© 2026 Aleksandra Dudek. Educational project, fictional company. 
